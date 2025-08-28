@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi 👋, I'm Sujit Sharma I'm a Cloud-DevOps Enthusiast
 
-<!--
-**sujitsha/sujitsha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 I’m currently working on Cloud - AWS,Azure & DevOps - Terraform, Kubernetes, Docker, Ansible, Jenkins
 
-Here are some ideas to get you started:
+🌱 I’m currently learning **DevOps (Ansible, Docker, Terraform, Kubernetes) & Multi Cloud as well as Hybrid Cloud **
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👯 I’m looking to collaborate on LinkedIn- Ankit Pramanik and youtube
+
+🤝 I’m looking to work on Projects
+
+💬 Ask me about anything related to Cloud & DevOps
+
+📫 How to reach me sujitsharma9836@gmail.com
+
+⚡ Fun fact i am a person who will push the door even if it says "PULL". XD
+
+Experience Software Engineer - DevOps @ Hexaware Technologies
+
+github
+
+Connect with me: (http://www.linkedin.com/in/sujit-sharma-5459b3228)
+
+Languages and Tools: AWS Microsoft_azure Ansible AWS ECR Apache Httpd git Docker html5 Apache Hadoop javascript kubernetes nodejs Haproxy Helm jenkins Openshift Python RHEL Mongo DB Terraform
